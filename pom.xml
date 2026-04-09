@@ -21,8 +21,9 @@
     <modules>
         <module>Model</module>
         <module>Dao</module>
-        <module>View</module>
         <module>JdbcDao</module>
+        <module>View</module>
+
     </modules>
 
     <properties>
@@ -59,17 +60,17 @@
             <dependency>
                 <groupId>org.jooq</groupId>
                 <artifactId>jooq</artifactId>
-                <version>3.19.9</version>
+                <version>3.21.0</version>
             </dependency>
             <dependency>
                 <groupId>org.jooq</groupId>
                 <artifactId>jooq-meta</artifactId>
-                <version>3.19.9</version>
+                <version>3.21.0</version>
             </dependency>
             <dependency>
                 <groupId>org.jooq</groupId>
                 <artifactId>jooq-codegen</artifactId>
-                <version>3.19.9</version>
+                <version>3.21.0</version>
             </dependency>
             <dependency>
                 <groupId>org.xerial</groupId>
